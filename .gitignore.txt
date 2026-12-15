@@ -1,0 +1,26 @@
+# 编译结果
+build/
+build-mingw/
+*.exe
+*.o
+*.obj
+*.dll
+*.lib
+*.pdb
+
+# 临时文件
+tmp/
+~$*
+*.tmp
+
+# 安装包和压缩包
+*.msi
+*.zip
+
+# IDE
+.vs/
+.vscode/
+.idea/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
